@@ -16,14 +16,15 @@ Create a "My Article" content type: In the WCH user interface, under Content Mod
 
     To set the "custom display" values, click on the little gear icon for the element.
 
-    Element name	Element type	Element custom display settings
-    Title	Text	(none)
-    Summary	Text	(none)
-    Author	Text	(none)
-    Body	Text	Multi line, Field width: 100, Field height: 10
-    Image	Image	Image profiles: Article
-    Publish Date	Date (Field type "Single date")	(none)
-    Category	Category	Select category: Article
+|Element name | Element type | Element custom display settings |
+| --- | --- | --- |
+|Title | Text | (none) |
+|Summary | Text | (none) |
+|Author	| Text | (none) |
+|Body | Text | Multi line, Field width: 100, Field height: 10 |
+|Image | Image | Image profiles: Article |
+|Publish Date | Date (Field type "Single date") | (none) |
+|Category | Category | Select category: Article |
 
 ## Content Items
 Create some sample content items using the Article content type: Go to Content -> My content and assets, and click the "Compose" link and select the "Article" content type. 
