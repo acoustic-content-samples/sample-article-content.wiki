@@ -1,10 +1,10 @@
-The following information is provided as a description of how you could manually create the content type and content associated with this sample package, for educational purposes only.   If you are pushing this sample article content package with wchtools CLI for use with the other samples, you do not need to follow these steps.  If you are creating your own new content type (other than Article) and content, for other uses, then these steps may help you understand how to do so.
+The following information is provided as a description of how you could manually create the content type and content associated with this sample package.  Note that you cannot create two content types with the same name, so if you have already pushed the sample-article-content package with wchtools, then you would need to change the names below in order to follow along with the manual steps.
 
 ## Taxonomy and Categories
-Create a "My Article" taxonomy with different categories: In the Watson Content Hub user interface, under Content Model -> Taxonomies, create a taxonomy named "My Article" by clicking the "Create taxonomy" button. Add a few categories (eg: "Travel", "Lifestyle", "Fashion", "Tech", etc) by clicking the "Add parent category" button. 
+Create a "Article" taxonomy with different categories: In the Watson Content Hub user interface, under Content Model -> Taxonomies, create a taxonomy named "Article" by clicking the "Create taxonomy" button. Add a few categories (eg: "Travel", "Lifestyle", "Fashion", "Tech", etc) by clicking the "Add parent category" button. 
 
 ## Image Profile
-Create a "My Article" Image profile with a "thumbnail" rendition: In the WCH user interface, under Content Model -> Image profiles, create an image profile named "My Article" by clicking the "Create image profile" button. Create a rendition with:
+Create a "Article" Image profile with a "thumbnail" rendition: In the WCH user interface, under Content Model -> Image profiles, create an image profile named "Article" by clicking the "Create image profile" button. Create a rendition with:
 
     Label: thumbnail
     Key: thumbnail (this should fill in automatically)
@@ -12,7 +12,7 @@ Create a "My Article" Image profile with a "thumbnail" rendition: In the WCH use
     Height: 500 Click the Add rendition button to complete the image profile. The thumbnail rendition will be used when rendering the site's card view.
 
 ## Content Type
-Create a "My Article" content type: In the WCH user interface, under Content Model -> Content types, create a content type named "My Article" with the following elements.
+Create a "Article" content type: In the WCH user interface, under Content Model -> Content types, create a content type named "Article" with the following elements.
 
     To set the "custom display" values, click on the little gear icon for the element.
 
