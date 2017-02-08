@@ -10,9 +10,11 @@ Create a "My Article" Image profile with a "thumbnail" rendition: In the WCH use
     Key: thumbnail (this should fill in automatically)
     Width: 800
     Height: 500 Click the Add rendition button to complete the image profile. The thumbnail rendition will be used when rendering the site's card view.
-    Create a "My Article" content type: In the WCH user interface, under Content Model -> Content types, create a content type named "My Article" with the following elements.
-    To set the "custom display" values, click on the little gear icon for the element.
 
+## Content Type
+Create a "My Article" content type: In the WCH user interface, under Content Model -> Content types, create a content type named "My Article" with the following elements.
+
+    To set the "custom display" values, click on the little gear icon for the element.
 
     Element name	Element type	Element custom display settings
     Title	Text	(none)
@@ -22,5 +24,8 @@ Create a "My Article" Image profile with a "thumbnail" rendition: In the WCH use
     Image	Image	Image profiles: Article
     Publish Date	Date (Field type "Single date")	(none)
     Category	Category	Select category: Article
-    Create some sample content items using the Article content type: Go to Content -> My content and assets, and click the "Compose" link and select the "Article" content type. 
-    Fill in all the fields. Repeat to add various items to the different categories (to fill out the navigation).
+
+## Content Items
+Create some sample content items using the Article content type: Go to Content -> My content and assets, and click the "Compose" link and select the "Article" content type. 
+
+Fill in all the fields. Repeat to add various items to the different categories (to fill out the navigation).
